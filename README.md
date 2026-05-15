@@ -1,0 +1,1 @@
+# saman-app-privacy_policy
