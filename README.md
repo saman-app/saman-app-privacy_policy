@@ -1,11 +1,8 @@
 # saman-app-privacy_policy
 
 **App Name:** Saman (سامان)
-**Company:** Saman
-**Email:** mokarmdev@gmail.com
-**Phone:** +967 781 577 599
-**Website:** Coming soon
-**Last Updated:** 2025-05-16
+**Email:** moizzaldein@gmail.com
+**Phone:** +967780900629
 
 ---
 
@@ -163,7 +160,5 @@ Your continued use of the App after the effective date of the revised policy con
 
 If you have any questions, concerns, or requests regarding this Privacy Policy or your personal data, please contact us:
 
-**Company:** Saman
-**Email:** mokarmdev@gmail.com
-**Phone:** +967 781 577 599
-**Website:** Coming soon
+**Email:** moizzaldein@gmail.com
+**Phone:** +967780900629
